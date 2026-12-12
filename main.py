@@ -14,7 +14,9 @@ the single catalyst; a bearish draft leaning on crowded longs was
 cut as a mood rather than a thesis. The kept line dates the call,
 names the exact close, states the direction through the R1 level,
 and pins it to the one flows figure that forces weekend shorts to
-cover.
+cover. Revision after the first local check: the call itself was
+kept, since adding the difficulty cut as a second catalyst broke
+the brief's single-catalyst rule and blurred the direction.
 """
 
 import os
